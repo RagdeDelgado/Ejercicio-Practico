@@ -20,7 +20,7 @@ public class DemoApplication {
     CommandLineRunner run() {
         return args -> {
 
-            // Lista de transacciones de ejemplo
+            // Lista
             List<TransactionDTO> transactions = List.of(
                     new TransactionDTO("1", 100.0, "DEPOSIT"),
                     new TransactionDTO("2", -50.0, "WITHDRAWAL"),
