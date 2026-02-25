@@ -23,7 +23,7 @@ public class DemoApplication {
             // Lista
             List<TransactionDTO> transactions = List.of(
                     new TransactionDTO("1", 100.0, "DEPOSIT"),
-                    new TransactionDTO("2", -50.0, "WITHDRAWAL"),
+                    new TransactionDTO("2", -50.2, "WITHDRAWAL"),
                     new TransactionDTO("3", 200.0, "WITHDRAWAL"),
                     new TransactionDTO("4", -30.0, "WITHDRAWAL"),
                     new TransactionDTO("5", 500.0, "DEPOSIT")
@@ -36,7 +36,7 @@ public class DemoApplication {
                             // 2
                             .map(tx -> new TransactionDTO(
                                     tx.getId(),
-                                    Math.abs(tx.getAmount()),
+                                    Math.ceil(tx.getAmount()),
                                     tx.getType()
                             ))
                             // 3
