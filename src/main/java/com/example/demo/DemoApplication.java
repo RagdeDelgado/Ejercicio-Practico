@@ -36,7 +36,7 @@ public class DemoApplication {
                             // 2
                             .map(tx -> new TransactionDTO(
                                     tx.getId(),
-                                    Math.ceil(tx.getAmount()),
+                                    Math.abs(tx.getAmount()),
                                     tx.getType()
                             ))
                             // 3
